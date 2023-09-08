@@ -49,6 +49,6 @@
 
 - FR07 - The system must allow `Psychologists` to create and maintain therapy progress notes.
 
-- FR07 - The system must allow `Psychologists` to create and maintain `Client` data, but without permitting deletion.
+- FR08 - The system must allow `Psychologists` to create and maintain `Client` data, but without permitting deletion.
 
 - FR09 - The system should enable session scheduling and cancellation.
