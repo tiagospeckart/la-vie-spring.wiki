@@ -1,5 +1,3 @@
-## Non-Functional Requirements
-
 - NFR01 - The system should be developed using the Spring Boot framework.
   
 - NFR02 - The system should be auditable, meaning audit fields must be present in all data classes.
