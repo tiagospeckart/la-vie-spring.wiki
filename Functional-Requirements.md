@@ -28,7 +28,7 @@
   - Session notes
   - Status (COMPLETED/PLANNED/CANCELLED)
 
-### Client
+## Client
 
 - FR04 - The system must enable Client management. Client information to be managed is:
   - Name
