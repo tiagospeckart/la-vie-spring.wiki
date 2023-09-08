@@ -1,6 +1,4 @@
-## Functional Requirements
-
-### Admin
+## Admin
 
 - FR01 - The system must allow the creation, deletion, updating, and listing of Admin users. The data for an Admin user are:
   - Name
@@ -9,7 +7,7 @@
   - Phone
   - Status (ACTIVE/INACTIVE)
 
-### Psychologist
+## Psychologist
 
 - FR02 - The system must allow the management of Psychologists. The relevant information includes:
   - Name
@@ -21,7 +19,7 @@
   - Biography
   - Status (ACTIVE/INACTIVE)
 
-### Session
+## Session
 
 - FR03 - The system must support the management of therapy sessions. Session information includes:
   - Psychologist associated with the session
@@ -41,7 +39,7 @@
   - Observations
   - Status (ACTIVE/INACTIVE)
 
-### Additional Features
+## Additional Features
 
 - FR05 - The system must provide secure authentication for `Admin` and `Psychologists`.
   
