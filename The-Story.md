@@ -13,7 +13,7 @@ But, considering restrictions such as manpower and time, the **scope** of the so
 
 I am a Psychologist as well a software developer, so I'm capable of writing about this domain. The most important, and essential feature, of a simple software for healthcare professionals is the capacity to register each session's **Therapy Progress Notes**. They should be *persistent*, *secure* and be connected to a *Therapist*, a *Client* and a *date* + *time*.
 
-Ideally, the Therapy Notes should be **encrypted** to prevent data breaches, as many of these documents contain extreme sensitive data. But, currently, this feature is beyond me with my current resources.
+Ideally, the Therapy Notes should be **encrypted** to prevent data breaches, as many of these documents contain sensitive sensitive data. But currently this feature is beyond me with my current resources.
 
 Psychologists should be able to create and maintain data from Clients. But data deletion should be reserved for the following role of Software Users, the Administrators.
 
